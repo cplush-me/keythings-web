@@ -1,0 +1,27 @@
+{
+	"name": "keythings-web",
+	"version": "1.0.0",
+	"private": true,
+	"description": "Marketing site (keythings.xyz), documentation site (docs.keythings.xyz), and brand assets for Keythings Wallet.",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/cplush-me/keythings-web.git"
+	},
+	"author": "Keythings / Keeta Team <info@keythings.xyz>",
+	"license": "SEE LICENSE IN LICENSE",
+	"workspaces": [
+		"apps/docs",
+		"apps/web",
+		"packages/brand"
+	],
+	"scripts": {
+		"web:dev": "cd apps/web && bun run dev",
+		"web:build": "cd apps/web && bun run build",
+		"web:lint": "cd apps/web && bun run lint",
+		"docs:dev": "cd apps/docs && bun run dev",
+		"docs:build": "cd apps/docs && bun run build",
+		"docs:lint": "cd apps/docs && bun run lint",
+		"build": "bun run docs:build && bun run web:build",
+		"lint": "bun run docs:lint && bun run web:lint"
+	}
+}
