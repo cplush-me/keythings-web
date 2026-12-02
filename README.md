@@ -1,6 +1,10 @@
+<p align="center">
+  <img src="./packages/brand/assets/keythings-logo.png" alt="Keythings Wallet" width="200" />
+</p>
+
 # Keythings Web & Docs
 
-Marketing site ([keythings.xyz](https://keythings.xyz)), documentation site ([docs.keythings.xyz](https://docs.keythings.xyz)), and shared brand assets for [Keythings Wallet](https://github.com/cplush-me/keythings-wallet-monorepo).
+Marketing site ([keythings.xyz](https://keythings.xyz)), documentation site ([docs.keythings.xyz](https://docs.keythings.xyz)), and shared brand assets for [Keythings Wallet](https://github.com/cplush-me/keythings-wallet).
 
 ## Repository structure
 
